@@ -1,0 +1,104 @@
+{
+  "dataset": "digital-frame-price-data/subscriptions",
+  "version": "0.1.0",
+  "updated": "2026-12-18",
+  "currency": "USD",
+  "note": "Annual fees where a firm number was published. A null amount means the fee was not confirmed on the check date. Free tiers are recorded as 0 only when the official page states no required recurring fee.",
+  "plans": [
+    {
+      "id": "skylight-calendar-plus",
+      "brand": "Skylight",
+      "name": "Calendar Plus",
+      "amount": 79,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-12-14",
+      "applies_to": ["skylight-calendar-2-15"],
+      "note": "Adds imports, rewards, meal planning and photo screensaver. Core calendars, tasks and lists remain available without it."
+    },
+    {
+      "id": "nixplay-lite",
+      "brand": "Nixplay",
+      "name": "Lite",
+      "amount": 19.99,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-10-28",
+      "applies_to": ["nixplay-w10k"],
+      "note": "100GB photo storage and automatic Google Photos albums."
+    },
+    {
+      "id": "nixplay-plus",
+      "brand": "Nixplay",
+      "name": "Plus",
+      "amount": 29.99,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-10-28",
+      "applies_to": ["nixplay-w10k"],
+      "note": "Unlimited storage and connected albums. Either paid tier enables Google Photos."
+    },
+    {
+      "id": "frameo-plus",
+      "brand": "Frameo",
+      "name": "Frameo+",
+      "amount": 16.99,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-10-28",
+      "applies_to": ["pexar-px-110"],
+      "note": "Remote management, larger phone batches and backup. Core photo sharing stays free."
+    },
+    {
+      "id": "frameo-premium",
+      "brand": "Frameo",
+      "name": "Premium",
+      "amount": 69.99,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-10-28",
+      "applies_to": ["pexar-px-110"],
+      "note": "Broader calendar tools, including multiple synced calendars and timed views."
+    },
+    {
+      "id": "dakboard-free",
+      "brand": "Dakboard",
+      "name": "Free",
+      "amount": 0,
+      "unit": "year",
+      "required": true,
+      "checked": "2026-08-29",
+      "applies_to": ["dakboard-touch-22"],
+      "note": "A free tier exists; feature limits apply."
+    },
+    {
+      "id": "dakboard-essential",
+      "brand": "Dakboard",
+      "name": "Essential",
+      "amount": null,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-08-29",
+      "applies_to": ["dakboard-touch-22"],
+      "note": "Tier name confirmed; fee not confirmed on the check date."
+    },
+    {
+      "id": "dakboard-plus",
+      "brand": "Dakboard",
+      "name": "Plus",
+      "amount": null,
+      "unit": "year",
+      "required": false,
+      "checked": "2026-08-29",
+      "applies_to": ["dakboard-touch-22"],
+      "note": "Tier name confirmed; fee not confirmed on the check date."
+    }
+  ],
+  "devices_without_required_fee": [
+    "pixstar-lux-10",
+    "westsee-zicalstar-156",
+    "skylight-calendar-2-15",
+    "nixplay-w10k",
+    "pexar-px-110"
+  ]
+}

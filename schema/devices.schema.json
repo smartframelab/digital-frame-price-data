@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/devices.schema.json",
+  "title": "Smart calendar and digital frame device record",
+  "type": "object",
+  "required": ["version", "updated", "currency", "market", "devices"],
+  "properties": {
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "updated": { "type": "string", "format": "date" },
+    "currency": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "market": { "type": "string" },
+    "method": { "type": "string" },
+    "devices": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/device" }
+    }
+  },
+  "$defs": {
+    "device": {
+      "type": "object",
+      "required": ["id", "brand", "model", "category", "price", "subscription", "checked"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "brand": { "type": "string" },
+        "model": { "type": "string" },
+        "category": { "enum": ["smart-calendar", "digital-photo-frame", "wall-dashboard", "art-device"] },
+        "display": { "type": "string" },
+        "platform": { "type": ["string", "null"] },
+        "price": { "$ref": "#/$defs/price" },
+        "subscription": { "$ref": "#/$defs/subscription" },
+        "source": { "type": ["string", "null"], "format": "uri" },
+        "source_note": { "type": "string" },
+        "checked": { "type": "string", "format": "date" }
+      },
+      "additionalProperties": false
+    },
+    "price": {
+      "type": "object",
+      "required": ["amount", "observed"],
+      "properties": {
+        "amount": { "type": ["number", "null"], "minimum": 0 },
+        "observed": { "type": ["string", "null"], "format": "date" },
+        "seller": { "type": ["string", "null"] },
+        "variant": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "subscription": {
+      "type": "object",
+      "required": ["required", "plans"],
+      "properties": {
+        "required": { "type": ["boolean", "null"] },
+        "plans": { "type": "array", "items": { "type": "string" } },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

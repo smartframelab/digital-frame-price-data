@@ -1,0 +1,145 @@
+{
+  "dataset": "digital-frame-price-data/price-observations",
+  "version": "0.1.0",
+  "updated": "2026-12-18",
+  "currency": "USD",
+  "market": "US",
+  "note": "One row per dated observation. Never overwrite a row; append a new one. A conflict flag means two sellers or sources disagreed on the same date and neither was treated as authoritative.",
+  "observations": [
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-12-14",
+      "amount": 269.99,
+      "seller": "Best Buy",
+      "variant": "White, SKU 6665550, sold by Best Buy",
+      "conflict": false,
+      "source": "https://www.bestbuy.com/product/skylight-calendar-2-15-inch-touchscreen-smart-calendar-and-chore-chart-white/6665550"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-12-14",
+      "amount": 269.99,
+      "seller": "Skylight",
+      "variant": "Classic White, option without Plus",
+      "conflict": false,
+      "source": "https://myskylight.com/products/skylight-calendar/"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-12-12",
+      "amount": 269.99,
+      "seller": "Skylight",
+      "variant": "Classic White, option without Plus",
+      "conflict": false,
+      "source": "https://myskylight.com/products/skylight-calendar/"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-12-04",
+      "amount": 319.99,
+      "seller": "Skylight",
+      "variant": "Classic White, option without Plus",
+      "conflict": false,
+      "source": "https://myskylight.com/products/skylight-calendar/"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-11-30",
+      "amount": 269.99,
+      "seller": "Amazon",
+      "variant": "Classic White, third-party price record",
+      "conflict": false,
+      "source": "https://dealzgrabby.com/deal/skylight-calendar-2-15-touchscreen-digital-calendar-classic"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-08-31",
+      "amount": 319.99,
+      "seller": "Best Buy",
+      "variant": "reconstructed from a dated price-history snapshot",
+      "conflict": false,
+      "source": "https://www.pricewatchpro.com/bestbuy/smart-home/skylight-calendar-2-15-inch-touchscreen-smart-calendar-and-chore-chart-white-BEDB49F8DC7449D0A270EF3121924709"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-05-04",
+      "amount": 249.99,
+      "seller": "Costco",
+      "variant": "bundle with extras, not comparable to screen-only offers",
+      "conflict": true,
+      "source": "https://mightdrop.com/costco-price-drops/79e47981-15-skylight-calendar-2-touchscreen-display-and-organizer-classic-bundle-2012125"
+    },
+    {
+      "device_id": "skylight-calendar-2-15",
+      "date": "2026-05-04",
+      "amount": 259.99,
+      "seller": "Best Buy",
+      "variant": "reported historical low from a price-history snapshot",
+      "conflict": false,
+      "source": "https://www.pricewatchpro.com/bestbuy/smart-home/skylight-calendar-2-15-inch-touchscreen-smart-calendar-and-chore-chart-white-BEDB49F8DC7449D0A270EF3121924709"
+    },
+    {
+      "device_id": "dakboard-touch-22",
+      "date": "2026-08-29",
+      "amount": 599.95,
+      "seller": "Dakboard shop",
+      "variant": "Touch 22 hardware reference price",
+      "conflict": false,
+      "source": "https://dakboard.com/"
+    },
+    {
+      "device_id": "nixplay-w10k",
+      "date": "2026-10-28",
+      "amount": 179.99,
+      "seller": "Nixplay US store",
+      "variant": "W10K Black & Silver",
+      "conflict": false,
+      "source": "https://www.nixplay.com/"
+    },
+    {
+      "device_id": "pexar-px-110",
+      "date": "2026-10-28",
+      "amount": 149.99,
+      "seller": "US store",
+      "variant": "Black, 32GB",
+      "conflict": false,
+      "source": null
+    },
+    {
+      "device_id": "pixstar-lux-10",
+      "date": "2026-10-28",
+      "amount": 139.99,
+      "seller": "US store",
+      "variant": "LUX 10, 16GB",
+      "conflict": false,
+      "source": null
+    },
+    {
+      "device_id": "linkdaze-101-white",
+      "date": "2026-12-18",
+      "amount": null,
+      "seller": "Manufacturer email",
+      "variant": "quoted $89 for the 10.1-inch line, exact SKU not matched",
+      "conflict": true,
+      "source": null
+    },
+    {
+      "device_id": "linkdaze-101-white",
+      "date": "2026-12-18",
+      "amount": 119.99,
+      "seller": "Manufacturer shop default view",
+      "variant": "default displayed price, size not confirmed by the view",
+      "conflict": true,
+      "source": null
+    },
+    {
+      "device_id": "linkdaze-156-white",
+      "date": "2026-12-18",
+      "amount": null,
+      "seller": "Manufacturer email",
+      "variant": "quoted $149+ for the 15.6-inch line, exact SKU not matched",
+      "conflict": true,
+      "source": null
+    }
+  ]
+}
